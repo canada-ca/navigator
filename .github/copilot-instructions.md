@@ -7,7 +7,7 @@ Navigator is a real-time collaborative threat modeling tool built with Elixir/Ph
 ## Working Effectively
 
 ### Prerequisites and Environment Setup
-- **CRITICAL**: This project requires Elixir 1.18.4 and Erlang/OTP 27.0.1 (specified in mix.exs)
+- **CRITICAL**: This project requires Elixir 1.20.5 and Erlang/OTP 29.2 (specified in mix.exs)
 - **CRITICAL**: Node.js 22.x is required for asset compilation
 - **CRITICAL**: PostgreSQL 13+ is required for the database
 - Use Docker Compose for development - it handles all dependencies correctly
@@ -16,7 +16,7 @@ Navigator is a real-time collaborative threat modeling tool built with Elixir/Ph
 **NEVER CANCEL builds or long-running commands. Set timeouts to 60+ minutes.**
 
 #### Native Development Setup
-**NOTE**: Requires exact Elixir 1.18.4 and Erlang/OTP 27.0.1. Ubuntu packages provide older versions that cause compatibility issues.
+**NOTE**: Requires exact Elixir 1.20.5 and Erlang/OTP 29.2. Ubuntu packages provide older versions that cause compatibility issues.
 
 ```bash
 # Install dependencies and setup database  
@@ -30,7 +30,7 @@ make dev
 # Starts server on http://0.0.0.0:4000
 ```
 
-**CURRENT LIMITATION**: The system Elixir version (1.14.0) is incompatible with project requirements (1.18.4). Use version managers like asdf or rely on Docker development.
+**CURRENT LIMITATION**: The system Elixir version (1.14.0) is incompatible with project requirements (1.20.5). Use version managers like asdf or rely on Docker development.
 
 ### Testing and Quality Assurance
 ```bash
@@ -126,11 +126,11 @@ The application provides a modern web interface with:
 
 ### Current Environment Limitations  
 - **Dockerfile Build Issues**: Network connectivity problems prevent full Docker builds
-- **Elixir Version Mismatch**: System Elixir 1.14.0 vs required 1.18.4 causes compatibility errors
+- **Elixir Version Mismatch**: System Elixir 1.14.0 vs required 1.20.5 causes compatibility errors
 - **Recommended Approach**: Use GitHub Codespaces or setup proper Elixir version management
 
 ### Build Issues
-- **Elixir version mismatch**: Use Docker Compose, GitHub Codespaces, or install Elixir 1.18.4 with asdf/kiex
+- **Elixir version mismatch**: Use Docker Compose, GitHub Codespaces, or install Elixir 1.20.5 with asdf/kiex
 - **Docker build failures**: Fix network connectivity issues in Dockerfile or use Codespaces  
 - **Database connection errors**: Ensure PostgreSQL is running and accessible
 - **Asset compilation failures**: Verify Node.js 22.x is installed

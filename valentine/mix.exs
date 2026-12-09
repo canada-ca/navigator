@@ -5,7 +5,7 @@ defmodule Valentine.MixProject do
     [
       app: :valentine,
       version: "0.1.0",
-      elixir: "~> 1.19.7",
+      elixir: "~> 1.20.5",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
@@ -52,6 +52,8 @@ defmodule Valentine.MixProject do
       {:dns_cluster, "~> 0.2.0"},
       {:bandit, "~> 1.5"},
       {:mock, "~> 0.3.0", only: :test},
+      # meck 0.9.x fails to compile on OTP 29; override mock's pinned requirement
+      {:meck, "~> 1.2", only: :test, override: true},
       {:primer_live, "~> 0.9"},
       {:mdex, "~> 0.2"},
       {:req_llm, "~> 1.6"},
