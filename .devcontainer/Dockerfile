@@ -1,4 +1,4 @@
-FROM elixir:1.18-slim
+FROM elixir:1.20.5-otp-29-slim
 
 # Install packages
 RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \

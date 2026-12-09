@@ -7,7 +7,7 @@ context: |
   mitigations, evidence, reference packs, exports, and AI-assisted analysis.
 
   Tech stack:
-  - Elixir 1.18.x
+  - Elixir 1.20.x
   - Phoenix LiveView
   - Ecto with PostgreSQL
   - Node 22 for frontend assets
